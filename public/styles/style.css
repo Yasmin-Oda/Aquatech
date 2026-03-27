@@ -1,0 +1,202 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+}
+
+
+.header {
+    background-color: #000;
+    border-bottom: 3px solid #00c2cb;
+}
+
+.header .container {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulo {
+    color: #00c2cb;
+    font-size: 28px;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #d4a373; 
+    font-size: 14px;
+}
+
+.agora a {
+    font-weight: bold;
+    color: #d4a373;
+
+}
+
+li {
+    color: #d4a373;
+}
+
+
+.banner {
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+    background-size: cover;
+    background-position: center;
+
+    height: 80vh;
+
+    display: flex;
+    align-items: center;
+}
+
+.banner p {
+    color: white;
+    font-size: 32px;
+    width: 200px;
+    line-height: 1.3;
+    margin-left: 320px;
+}
+
+.banner span {
+    font-weight: bold;
+}
+
+
+.social {
+    background-color: #e5e5e5;
+    padding: 50px 0;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.box {
+    width: 250px;
+    text-align: center;
+}
+
+.box img {
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+
+.box h4 {
+    color: #DF6E94;
+    margin: 10px 0 5px;
+}
+
+.box p {
+    font-size: 14px;
+}
+
+
+.login {
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.card {
+    background-color: #dcdcdc;
+    padding: 15px;
+    border-radius: 12px;
+    width: 480px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    text-align: center;
+    margin: auto;
+}
+
+.card h2 {
+    color: #DF6E94;
+    margin-bottom: 15px;
+}
+
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.campo span {
+    color: #DF6E94;
+    font-size: 13px;
+    margin-bottom: 3px;
+    font-weight: bold;
+}
+
+.campo input {
+    padding: 6px;
+    border: 2px solid #00c2cb;
+    border-radius: 8px;
+    outline: none;
+    text-align: center;
+}
+
+
+.botao {
+    background-color: #F21667;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    width: 120px;
+    align-self: center;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.botao:hover {
+    opacity: 0.9;
+}
+
+
+
+.footer {
+    background-color: #3bb3c3;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.footer .container {
+    justify-content: center;
+    flex-direction: column;
+}
+
+.version {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
